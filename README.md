@@ -22,7 +22,7 @@ This is a software developed using:
 3. for that you need to have a npm
 4. first you run the npm like enter(npm start)
 5. the open the http://192.168.56.1:3000
-6. but first of all you need to text me then i well make for you a login and it will need a username and passward then after that you have thier own home page and you will use it fpor ypourself
+6. but first of all you need to text me then i well make for you a login and it will need a username and passward then after that you have thier own home page and you will use it for yourself
    
 
 ## Author
